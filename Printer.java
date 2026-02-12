@@ -1,52 +1,52 @@
 class Printer {
 
-    static boolean isPrinting = false;
-    static int currentCopies ;
-    static int minCopies ;
-    static int maxCopies = 5;
-
-    static boolean onOrOff() {
-
-        if (!isPrinting) {
-            isPrinting = true;
-            System.out.println("The printer is turned ON");
-        } else {
-            isPrinting = false;
-            System.out.println("The printer is turned OFF");
-        }
-
-        return isPrinting;
+    static double getPrice() {
+        System.out.println("Fetching Printer price...");
+        return 18990.00;
     }
 
-    public static void increaseCopies() {
-
-        if (isPrinting) {
-
-            if (currentCopies < maxCopies) {
-                currentCopies++;
-                System.out.println("Current Copies : " + currentCopies);
-            } else {
-                System.out.println("Maximum copies limit reached...");
-            }
-
-        } else {
-            System.out.println("Please turn ON the printer first!");
-        }
+    static String getBrand() {
+        System.out.println("Fetching Brand...");
+        return "HP";
     }
 
-    public static void decreaseCopies() {
+    static String getManufacturer() {
+        System.out.println("Fetching Manufacturer...");
+        return "HP India";
+    }
 
-        if (isPrinting) {
+    static String getModel() {
+        System.out.println("Fetching Model...");
+        return "Smart Tank 580";
+    }
 
-            if (currentCopies > minCopies) {
-                currentCopies--;
-                System.out.println("Current Copies : " + currentCopies);
-            } else {
-                System.out.println("Copies already at minimum...");
-            }
+    static String getPrinterType() {
+        System.out.println("Fetching Printer Type...");
+        return "All-in-One Ink Tank";
+    }
 
-        } else {
-            System.out.println("Please turn ON the printer first!");
-        }
+    static String getPrintTechnology() {
+        System.out.println("Fetching Print Technology...");
+        return "Inkjet";
+    }
+
+    static String getPrintResolution() {
+        System.out.println("Fetching Print Resolution...");
+        return "4800 x 1200 dpi";
+    }
+
+    static String getPrintSpeed() {
+        System.out.println("Fetching Print Speed...");
+        return "12 ppm Black";
+    }
+
+    static String getConnectivity() {
+        System.out.println("Fetching Connectivity...");
+        return "WiFi, USB";
+    }
+
+    static String getColour() {
+        System.out.println("Fetching Colour...");
+        return "White";
     }
 }

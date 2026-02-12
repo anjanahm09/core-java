@@ -1,52 +1,52 @@
 class WashingMachine {
 
-    static boolean isWashing = false;
-    static int currentLevel = 1;  
-    static int minLevel = 1;
-    static int maxLevel = 5;
-
-    static boolean onOrOff() {
-
-        if (!isWashing) {
-            isWashing = true;
-            System.out.println("The washing machine is turned ON");
-        } else {
-            isWashing = false;
-            System.out.println("The washing machine is turned OFF");
-        }
-
-        return isWashing;
+    static double getPrice() {
+        System.out.println("Fetching Washing Machine price...");
+        return 38500.00;
     }
 
-    public static void increaseLevel() {
-
-        if (isWashing) {
-
-            if (currentLevel < maxLevel) {
-                currentLevel++;
-                System.out.println("Current Wash Level : " + currentLevel);
-            } else {
-                System.out.println("Maximum wash level reached...");
-            }
-
-        } else {
-            System.out.println("Please turn ON the washing machine first!");
-        }
+    static String getBrand() {
+        System.out.println("Fetching Brand...");
+        return "Samsung";
     }
 
-    public static void decreaseLevel() {
+    static String getManufacturer() {
+        System.out.println("Fetching Manufacturer...");
+        return "Samsung Electronics";
+    }
 
-        if (isWashing) {
+    static String getModel() {
+        System.out.println("Fetching Model...");
+        return "WW80T554DAN";
+    }
 
-            if (currentLevel > minLevel) {
-                currentLevel--;
-                System.out.println("Current Wash Level : " + currentLevel);
-            } else {
-                System.out.println("Minimum wash level reached...");
-            }
+    static String getCapacity() {
+        System.out.println("Fetching Capacity...");
+        return "8 Kg";
+    }
 
-        } else {
-            System.out.println("Please turn ON the washing machine first!");
-        }
+    static String getLoadingType() {
+        System.out.println("Fetching Loading Type...");
+        return "Front Load";
+    }
+
+    static String getEnergyRating() {
+        System.out.println("Fetching Energy Rating...");
+        return "5 Star";
+    }
+
+    static String getSpinSpeed() {
+        System.out.println("Fetching Spin Speed...");
+        return "1400 RPM";
+    }
+
+    static String getWashPrograms() {
+        System.out.println("Fetching Wash Programs...");
+        return "12 Programs";
+    }
+
+    static String getColour() {
+        System.out.println("Fetching Colour...");
+        return "Inox Silver";
     }
 }

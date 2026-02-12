@@ -1,52 +1,52 @@
 class Refrigerator {
 
-    static boolean isRunning = false;
-    static int currentTemperature = 3; 
-    static int minTemperature = 1;
-    static int maxTemperature = 7;
-
-    static boolean onOrOff() {
-
-        if (!isRunning) {
-            isRunning = true;
-            System.out.println("The refrigerator is turned ON");
-        } else {
-            isRunning = false;
-            System.out.println("The refrigerator is turned OFF");
-        }
-
-        return isRunning;
+    static double getPrice() {
+        System.out.println("Fetching Refrigerator price...");
+        return 32990.00;
     }
 
-    public static void increaseTemperature() {
-
-        if (isRunning) {
-
-            if (currentTemperature < maxTemperature) {
-                currentTemperature++;
-                System.out.println("Current Temperature : " + currentTemperature + "°C");
-            } else {
-                System.out.println("Maximum temperature reached...");
-            }
-
-        } else {
-            System.out.println("Please turn ON the refrigerator first!");
-        }
+    static String getBrand() {
+        System.out.println("Fetching Brand...");
+        return "LG";
     }
 
-    public static void decreaseTemperature() {
+    static String getManufacturer() {
+        System.out.println("Fetching Manufacturer...");
+        return "LG Electronics";
+    }
 
-        if (isRunning) {
+    static String getModel() {
+        System.out.println("Fetching Model...");
+        return "GL-T292RPZX";
+    }
 
-            if (currentTemperature > minTemperature) {
-                currentTemperature--;
-                System.out.println("Current Temperature : " + currentTemperature + "°C");
-            } else {
-                System.out.println("Minimum temperature reached...");
-            }
+    static String getCapacity() {
+        System.out.println("Fetching Capacity...");
+        return "260 Litres";
+    }
 
-        } else {
-            System.out.println("Please turn ON the refrigerator first!");
-        }
+    static String getEnergyRating() {
+        System.out.println("Fetching Energy Rating...");
+        return "3 Star";
+    }
+
+    static String getCoolingType() {
+        System.out.println("Fetching Cooling Type...");
+        return "Frost Free";
+    }
+
+    static String getCompressorType() {
+        System.out.println("Fetching Compressor Type...");
+        return "Smart Inverter Compressor";
+    }
+
+    static String getNumberOfDoors() {
+        System.out.println("Fetching Number of Doors...");
+        return "Double Door";
+    }
+
+    static String getColour() {
+        System.out.println("Fetching Colour...");
+        return "Shiny Steel";
     }
 }
